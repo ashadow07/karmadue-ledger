@@ -1,0 +1,9 @@
+{
+  "recipe": "kd-log-head-v1",
+  "anchored_on": "2026-12-02",
+  "seq": 18379,
+  "row_hash": "f0dff4ba5ef31220e09b0f3ab666cb7b7af634688ca0df95f1c47cb0ee03f3c9",
+  "signed_text": "kd-log-head-v1\n2026-12-02\n18379\nf0dff4ba5ef31220e09b0f3ab666cb7b7af634688ca0df95f1c47cb0ee03f3c9",
+  "signature": "rP2xcR6WvI5eGURAh0uZ8xBaQZOSRb8sLzn4qTKErS6CbgmDtyvRyCYXRutEYSaLS-a-5p3KhkLvZkrMQ0xaBA",
+  "key_id": "kd-passport-1"
+}
